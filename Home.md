@@ -1,1 +1,3 @@
-Welcome to the expat-helper wiki!
+# Product Vision
+
+[Our Vision](Product Vision)
