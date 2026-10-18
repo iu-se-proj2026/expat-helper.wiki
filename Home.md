@@ -1,3 +1,3 @@
 # Product Vision
 
-[Our Vision](Product Vision)
+[Our Vision](Product_Vision)
