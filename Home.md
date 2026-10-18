@@ -6,4 +6,4 @@
 
 ## Personas
 
-[Example Persona](Persona1)
+* [Example Persona](Persona1)
