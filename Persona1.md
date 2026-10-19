@@ -2,8 +2,8 @@
 
 ## General Info
 
-* Age
-* Occupation
+* Age: 21
+* Occupation: Student
 
 ## Biggest Need
 
