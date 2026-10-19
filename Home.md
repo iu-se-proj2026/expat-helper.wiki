@@ -7,7 +7,8 @@
 
 ## Personas
 
-* [Example Persona](Persona1)
+* [Anne](Persona1)
+* [Jonas](Persona2)
 
 # Team
 
