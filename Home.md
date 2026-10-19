@@ -15,5 +15,4 @@
 [S](Team_S)
 
 [Abdoulaye](Team_A)
-[Udo](https://github.com/iu-se-proj2026/expat-helper/wiki/Udo)
-[Arjun] (Team_Arjun)
+[Udo](https://github.com/iu-se-proj2026/expat-helper/wiki/Udo
