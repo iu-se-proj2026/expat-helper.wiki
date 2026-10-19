@@ -17,6 +17,22 @@
 
 [Abdoulaye](Team_A)
 
+# Product Vision
+
+[Our Vision](Product_Vision)
+
+# Requirements
+
+## Personas
+
+* [Example Persona](Persona1)
+
+# Team
+
+[Marc](Team_Marc)
+
+[Gomzy](Team_Gomi)
+
 [M Abubakar](M_Abubakar)
 
 [Udo](https://github.com/iu-se-proj2026/expat-helper/wiki/Udo)
