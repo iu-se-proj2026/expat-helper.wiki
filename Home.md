@@ -19,10 +19,6 @@
 
 [Dora](https://github.com/iu-se-proj2026/expat-helper/wiki/Dora)
 
-# Product Vision
-
-[Our Vision](Product_Vision)
-
 # Requirements
 
 ## Personas
