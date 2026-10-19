@@ -1,3 +1,9 @@
+# Project Ideas
+
+* add your idea
+* ...
+
+---
 
 # Product Vision
 
