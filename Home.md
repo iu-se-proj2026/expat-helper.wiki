@@ -25,4 +25,4 @@
 
 [M](https://github.com/iu-se-proj2026/expat-helper/wiki/M)
 
-[Martin](https://github.com/MartiniisLuther)
+[Martiniis](https://github.com/MartiniisLuther)
