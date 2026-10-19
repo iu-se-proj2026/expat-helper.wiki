@@ -15,4 +15,7 @@
 [S](Team_S)
 
 [Abdoulaye](Team_A)
+
+[M Abubakar](M_Abubakar)
+
 [Udo](https://github.com/iu-se-proj2026/expat-helper/wiki/Udo
