@@ -26,3 +26,5 @@
 [M](https://github.com/iu-se-proj2026/expat-helper/wiki/M)
 
 [Martiniis](https://github.com/MartiniisLuther)
+
+[S](Team_S)
