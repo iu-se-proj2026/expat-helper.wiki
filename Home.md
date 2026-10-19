@@ -12,7 +12,6 @@
 
 [Marc](Team_Marc)
 
-[Gomzy] (Team Gomi)
 
 [S](Team_S)
 
