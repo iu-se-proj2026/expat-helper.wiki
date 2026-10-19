@@ -4,7 +4,7 @@
 
 * Age: 32 Years
 * Occupation: Engineer
-* Expat Duration: 3 Years
+* is Expat for: 3 Years
 
 ## Biggest Need
 
