@@ -9,6 +9,6 @@
 
 * TODO
 
-## Why they use our product
+## How they use our product
 
 * TODO
