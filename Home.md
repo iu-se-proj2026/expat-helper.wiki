@@ -11,7 +11,7 @@
 # Team
 
 [Marc](Team_Marc)
-
+[Gomzy] (Team Gomi)
 [S](Team_S)
 
 [Abdoulaye](Team_A)
