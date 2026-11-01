@@ -1,7 +1,7 @@
 # Project Ideas
 
-* add your idea
-* ...
+* algorithm visualization software
+* online marketplace
 
 ---
 
@@ -33,5 +33,6 @@
 [M](https://github.com/iu-se-proj2026/expat-helper/wiki/M)
 
 [Martiniis](https://youtu.be/dQw4w9WgXcQ?si=HyPXJun1vJJ-ZT_J)
+[Abdoulaye](Team_A)
 
 [S](Team_S)
