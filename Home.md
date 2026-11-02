@@ -4,7 +4,7 @@
 * online marketplace
 * Flatshare (WG) Manager 
 * Cross-Border Expat Payment Support
-* Programming Language teaching software (i.e., user gets to complete partial code with correct snippets)
+* Programming Language teaching software (i.e., user gets to complete partial code with correct snippets, debugs non-functional code, etc)
 ---
 
 # Product Vision
