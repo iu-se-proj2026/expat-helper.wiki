@@ -30,7 +30,7 @@
 
 [Dora](https://github.com/iu-se-proj2026/expat-helper/wiki/Dora)
 
-[M](https://github.com/iu-se-proj2026/expat-helper/wiki/M)
+[Bhavya](https://github.com/iu-se-proj2026/expat-helper/wiki/Bhavya-Tripathi)
 
 [Martiniis](https://youtu.be/dQw4w9WgXcQ?si=HyPXJun1vJJ-ZT_J)
 
